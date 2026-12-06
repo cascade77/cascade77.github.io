@@ -453,6 +453,31 @@ main a
     width: 39px;
 }
 
+.pdf_link
+{
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    margin-right: 0;
+    padding: 0 5px 0 4px;
+    background: rgba(220, 228, 224, 0.68);
+    border: 1px solid var(--line);
+    font-size: 0.72rem;
+    text-decoration: none;
+}
+
+.pdf_link img
+{
+    display: block;
+    width: 12px;
+    height: 15px;
+}
+
+.entry_links a + a
+{
+    margin-left: 6px;
+}
+
 .quiet
 {
     color: var(--quiet);
